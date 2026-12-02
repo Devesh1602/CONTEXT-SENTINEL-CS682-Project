@@ -1,0 +1,12 @@
+{
+  "detector": "protectai",
+  "max_length": 512,
+  "overlap": 64,
+  "chunker": "hf",
+  "chunk_tokenizer": "microsoft/deberta-v3-small",
+  "aggregation": "max chunk probability",
+  "python": "3.13.16",
+  "hub_id": "protectai/deberta-v3-base-prompt-injection-v2",
+  "note": "SAFE=0, INJECTION=1. Apache-2.0",
+  "chunks_truncated_by_model_tokenizer": 1328
+}

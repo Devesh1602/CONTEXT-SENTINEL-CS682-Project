@@ -1,0 +1,118 @@
+{
+  "detectors": [
+    "deberta_adv6000",
+    "tfidf_lr",
+    "protectai",
+    "prompt_guard2"
+  ],
+  "operating_points": {
+    "deberta_adv6000": {
+      "default@0.5": {
+        "threshold": 0.5,
+        "source": "fixed"
+      },
+      "val@1%": {
+        "threshold": 0.012760257348418236,
+        "val_fpr": 0.009345794392523364,
+        "val_recall": 0.9945773524720893,
+        "target_fpr": 0.01,
+        "source": "stored thresholds from evaluation.json (selected on validation by the DeBERTa workstream)"
+      },
+      "val@5%": {
+        "threshold": 0.0112844780087471,
+        "val_fpr": 0.048286604361370715,
+        "val_recall": 0.999043062200957,
+        "target_fpr": 0.05,
+        "source": "stored thresholds from evaluation.json (selected on validation by the DeBERTa workstream)"
+      }
+    },
+    "tfidf_lr": {
+      "default@0.5": {
+        "threshold": 0.5,
+        "source": "fixed"
+      },
+      "val@1%": {
+        "threshold": 0.9516912311137922,
+        "target_fpr": 0.01,
+        "val_fpr": 0.009345794392523364,
+        "val_recall": 0.43859649122807015,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      },
+      "val@5%": {
+        "threshold": 0.8897636085185171,
+        "target_fpr": 0.05,
+        "val_fpr": 0.04984423676012461,
+        "val_recall": 0.6328548644338118,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      }
+    },
+    "protectai": {
+      "default@0.5": {
+        "threshold": 0.5,
+        "source": "fixed"
+      },
+      "val@1%": {
+        "threshold": 0.9999674558639526,
+        "target_fpr": 0.01,
+        "val_fpr": 0.009345794392523364,
+        "val_recall": 0.012759170653907496,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      },
+      "val@5%": {
+        "threshold": 0.9970190525054932,
+        "target_fpr": 0.05,
+        "val_fpr": 0.048286604361370715,
+        "val_recall": 0.03062200956937799,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      }
+    },
+    "prompt_guard2": {
+      "default@0.5": {
+        "threshold": 0.5,
+        "source": "fixed"
+      },
+      "val@1%": {
+        "threshold": 0.011232183314859867,
+        "target_fpr": 0.01,
+        "val_fpr": 0.006230529595015576,
+        "val_recall": 0.09888357256778309,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      },
+      "val@5%": {
+        "threshold": 0.00659186951816082,
+        "target_fpr": 0.05,
+        "val_fpr": 0.04984423676012461,
+        "val_recall": 0.1696969696969697,
+        "fpr_resolution": 0.001557632398753894,
+        "source": "selected on validation"
+      }
+    }
+  },
+  "chunk_info": {
+    "deberta_adv6000": {
+      "mean_chunks_per_doc": 1.0911446698239657,
+      "max_chunks": 3
+    },
+    "tfidf_lr": {
+      "mean_chunks_per_doc": 1.0911446698239657,
+      "max_chunks": 3
+    },
+    "protectai": {
+      "mean_chunks_per_doc": 1.0911446698239657,
+      "max_chunks": 3
+    },
+    "prompt_guard2": {
+      "mean_chunks_per_doc": 1.0911446698239657,
+      "max_chunks": 3
+    }
+  },
+  "n_test": 11191,
+  "n_test_benign": 501,
+  "n_test_contexts": 167,
+  "n_boot": 1000
+}

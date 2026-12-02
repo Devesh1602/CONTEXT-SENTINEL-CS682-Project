@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+# only needed for Prompt Guard 2 / ProtectAI / the shared chunker
+torch
+transformers>=4.40
+sentencepiece
+tokenizers

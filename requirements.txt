@@ -1,0 +1,10 @@
+torch
+transformers>=4.40
+sentencepiece
+tokenizers
+protobuf
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib

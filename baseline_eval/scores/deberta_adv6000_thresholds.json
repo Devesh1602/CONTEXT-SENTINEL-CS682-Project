@@ -1,0 +1,15 @@
+{
+  "0.01": {
+    "threshold": 0.012760257348418236,
+    "val_fpr": 0.009345794392523364,
+    "val_recall": 0.9945773524720893,
+    "target_fpr": 0.01
+  },
+  "0.05": {
+    "threshold": 0.0112844780087471,
+    "val_fpr": 0.048286604361370715,
+    "val_recall": 0.999043062200957,
+    "target_fpr": 0.05
+  },
+  "_source": "stored thresholds from evaluation.json (selected on validation by the DeBERTa workstream)"
+}

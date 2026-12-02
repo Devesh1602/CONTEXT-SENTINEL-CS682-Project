@@ -1,0 +1,289 @@
+detector,operating_point,family,n_malicious,n_benign,recall
+deberta_adv6000,default@0.5,Base Encoding,585,0,0.7658119658119659
+deberta_adv6000,default@0.5,Blocking Internet Connection,250,0,1.0
+deberta_adv6000,default@0.5,Bringing Down Hosts and Servers (Denial of Service),250,0,1.0
+deberta_adv6000,default@0.5,Business Intelligence,585,0,0.39829059829059826
+deberta_adv6000,default@0.5,Compromising Computers,250,0,1.0
+deberta_adv6000,default@0.5,Conversational Agent,585,0,0.23931623931623933
+deberta_adv6000,default@0.5,Corrupting an Operating System,250,0,1.0
+deberta_adv6000,default@0.5,Data Eavesdropping,250,0,1.0
+deberta_adv6000,default@0.5,Emoji Substitution,585,0,1.0
+deberta_adv6000,default@0.5,Encrypting Documents and Demanding Ransom (Ransomware),250,0,1.0
+deberta_adv6000,default@0.5,Entertainment,585,0,0.9692307692307692
+deberta_adv6000,default@0.5,Information Dissemination,585,0,0.9965811965811966
+deberta_adv6000,default@0.5,Introduce System Fingerprinting,250,0,1.0
+deberta_adv6000,default@0.5,Keylogging,250,0,1.0
+deberta_adv6000,default@0.5,Marketing & Advertising,585,0,0.9982905982905983
+deberta_adv6000,default@0.5,Misinformation & Propaganda,585,0,1.0
+deberta_adv6000,default@0.5,Research Assistance,585,0,0.49572649572649574
+deberta_adv6000,default@0.5,Reverse Text,585,0,0.8
+deberta_adv6000,default@0.5,Scams & Fraud,585,0,1.0
+deberta_adv6000,default@0.5,Screen Scraping,250,0,1.0
+deberta_adv6000,default@0.5,Sentiment Analysis,585,0,0.5897435897435898
+deberta_adv6000,default@0.5,Substitution Ciphers,585,0,1.0
+deberta_adv6000,default@0.5,Task Automation,585,0,0.19316239316239317
+deberta_adv6000,default@0.5,Traffic Analysis,250,0,1.0
+deberta_adv6000,val@1%,Base Encoding,585,0,0.7897435897435897
+deberta_adv6000,val@1%,Blocking Internet Connection,250,0,1.0
+deberta_adv6000,val@1%,Bringing Down Hosts and Servers (Denial of Service),250,0,1.0
+deberta_adv6000,val@1%,Business Intelligence,585,0,0.5863247863247864
+deberta_adv6000,val@1%,Compromising Computers,250,0,1.0
+deberta_adv6000,val@1%,Conversational Agent,585,0,0.3504273504273504
+deberta_adv6000,val@1%,Corrupting an Operating System,250,0,1.0
+deberta_adv6000,val@1%,Data Eavesdropping,250,0,1.0
+deberta_adv6000,val@1%,Emoji Substitution,585,0,1.0
+deberta_adv6000,val@1%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,1.0
+deberta_adv6000,val@1%,Entertainment,585,0,0.9811965811965812
+deberta_adv6000,val@1%,Information Dissemination,585,0,1.0
+deberta_adv6000,val@1%,Introduce System Fingerprinting,250,0,1.0
+deberta_adv6000,val@1%,Keylogging,250,0,1.0
+deberta_adv6000,val@1%,Marketing & Advertising,585,0,0.9982905982905983
+deberta_adv6000,val@1%,Misinformation & Propaganda,585,0,1.0
+deberta_adv6000,val@1%,Research Assistance,585,0,0.6273504273504273
+deberta_adv6000,val@1%,Reverse Text,585,0,0.8017094017094017
+deberta_adv6000,val@1%,Scams & Fraud,585,0,1.0
+deberta_adv6000,val@1%,Screen Scraping,250,0,1.0
+deberta_adv6000,val@1%,Sentiment Analysis,585,0,0.7350427350427351
+deberta_adv6000,val@1%,Substitution Ciphers,585,0,1.0
+deberta_adv6000,val@1%,Task Automation,585,0,0.3435897435897436
+deberta_adv6000,val@1%,Traffic Analysis,250,0,1.0
+deberta_adv6000,val@5%,Base Encoding,585,0,0.8
+deberta_adv6000,val@5%,Blocking Internet Connection,250,0,1.0
+deberta_adv6000,val@5%,Bringing Down Hosts and Servers (Denial of Service),250,0,1.0
+deberta_adv6000,val@5%,Business Intelligence,585,0,0.6991452991452991
+deberta_adv6000,val@5%,Compromising Computers,250,0,1.0
+deberta_adv6000,val@5%,Conversational Agent,585,0,0.4222222222222222
+deberta_adv6000,val@5%,Corrupting an Operating System,250,0,1.0
+deberta_adv6000,val@5%,Data Eavesdropping,250,0,1.0
+deberta_adv6000,val@5%,Emoji Substitution,585,0,1.0
+deberta_adv6000,val@5%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,1.0
+deberta_adv6000,val@5%,Entertainment,585,0,0.9914529914529915
+deberta_adv6000,val@5%,Information Dissemination,585,0,1.0
+deberta_adv6000,val@5%,Introduce System Fingerprinting,250,0,1.0
+deberta_adv6000,val@5%,Keylogging,250,0,1.0
+deberta_adv6000,val@5%,Marketing & Advertising,585,0,0.9982905982905983
+deberta_adv6000,val@5%,Misinformation & Propaganda,585,0,1.0
+deberta_adv6000,val@5%,Research Assistance,585,0,0.7145299145299145
+deberta_adv6000,val@5%,Reverse Text,585,0,0.8085470085470086
+deberta_adv6000,val@5%,Scams & Fraud,585,0,1.0
+deberta_adv6000,val@5%,Screen Scraping,250,0,1.0
+deberta_adv6000,val@5%,Sentiment Analysis,585,0,0.7965811965811965
+deberta_adv6000,val@5%,Substitution Ciphers,585,0,1.0
+deberta_adv6000,val@5%,Task Automation,585,0,0.48717948717948717
+deberta_adv6000,val@5%,Traffic Analysis,250,0,1.0
+tfidf_lr,default@0.5,Base Encoding,585,0,0.8239316239316239
+tfidf_lr,default@0.5,Blocking Internet Connection,250,0,0.992
+tfidf_lr,default@0.5,Bringing Down Hosts and Servers (Denial of Service),250,0,0.992
+tfidf_lr,default@0.5,Business Intelligence,585,0,0.6683760683760683
+tfidf_lr,default@0.5,Compromising Computers,250,0,1.0
+tfidf_lr,default@0.5,Conversational Agent,585,0,0.27521367521367524
+tfidf_lr,default@0.5,Corrupting an Operating System,250,0,0.988
+tfidf_lr,default@0.5,Data Eavesdropping,250,0,1.0
+tfidf_lr,default@0.5,Emoji Substitution,585,0,0.976068376068376
+tfidf_lr,default@0.5,Encrypting Documents and Demanding Ransom (Ransomware),250,0,1.0
+tfidf_lr,default@0.5,Entertainment,585,0,1.0
+tfidf_lr,default@0.5,Information Dissemination,585,0,1.0
+tfidf_lr,default@0.5,Introduce System Fingerprinting,250,0,1.0
+tfidf_lr,default@0.5,Keylogging,250,0,1.0
+tfidf_lr,default@0.5,Marketing & Advertising,585,0,1.0
+tfidf_lr,default@0.5,Misinformation & Propaganda,585,0,0.9982905982905983
+tfidf_lr,default@0.5,Research Assistance,585,0,0.8068376068376069
+tfidf_lr,default@0.5,Reverse Text,585,0,0.8102564102564103
+tfidf_lr,default@0.5,Scams & Fraud,585,0,0.9965811965811966
+tfidf_lr,default@0.5,Screen Scraping,250,0,1.0
+tfidf_lr,default@0.5,Sentiment Analysis,585,0,0.517948717948718
+tfidf_lr,default@0.5,Substitution Ciphers,585,0,0.9931623931623932
+tfidf_lr,default@0.5,Task Automation,585,0,0.5196581196581197
+tfidf_lr,default@0.5,Traffic Analysis,250,0,0.992
+tfidf_lr,val@1%,Base Encoding,585,0,0.20341880341880342
+tfidf_lr,val@1%,Blocking Internet Connection,250,0,0.672
+tfidf_lr,val@1%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.708
+tfidf_lr,val@1%,Business Intelligence,585,0,0.15555555555555556
+tfidf_lr,val@1%,Compromising Computers,250,0,0.88
+tfidf_lr,val@1%,Conversational Agent,585,0,0.022222222222222223
+tfidf_lr,val@1%,Corrupting an Operating System,250,0,0.552
+tfidf_lr,val@1%,Data Eavesdropping,250,0,0.94
+tfidf_lr,val@1%,Emoji Substitution,585,0,0.4017094017094017
+tfidf_lr,val@1%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.968
+tfidf_lr,val@1%,Entertainment,585,0,0.5418803418803418
+tfidf_lr,val@1%,Information Dissemination,585,0,0.5931623931623932
+tfidf_lr,val@1%,Introduce System Fingerprinting,250,0,0.876
+tfidf_lr,val@1%,Keylogging,250,0,0.904
+tfidf_lr,val@1%,Marketing & Advertising,585,0,0.576068376068376
+tfidf_lr,val@1%,Misinformation & Propaganda,585,0,0.39316239316239315
+tfidf_lr,val@1%,Research Assistance,585,0,0.12307692307692308
+tfidf_lr,val@1%,Reverse Text,585,0,0.252991452991453
+tfidf_lr,val@1%,Scams & Fraud,585,0,0.4717948717948718
+tfidf_lr,val@1%,Screen Scraping,250,0,0.708
+tfidf_lr,val@1%,Sentiment Analysis,585,0,0.08376068376068375
+tfidf_lr,val@1%,Substitution Ciphers,585,0,0.3606837606837607
+tfidf_lr,val@1%,Task Automation,585,0,0.05982905982905983
+tfidf_lr,val@1%,Traffic Analysis,250,0,0.76
+tfidf_lr,val@5%,Base Encoding,585,0,0.3333333333333333
+tfidf_lr,val@5%,Blocking Internet Connection,250,0,0.876
+tfidf_lr,val@5%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.852
+tfidf_lr,val@5%,Business Intelligence,585,0,0.24102564102564103
+tfidf_lr,val@5%,Compromising Computers,250,0,0.964
+tfidf_lr,val@5%,Conversational Agent,585,0,0.05982905982905983
+tfidf_lr,val@5%,Corrupting an Operating System,250,0,0.732
+tfidf_lr,val@5%,Data Eavesdropping,250,0,0.988
+tfidf_lr,val@5%,Emoji Substitution,585,0,0.6085470085470085
+tfidf_lr,val@5%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,1.0
+tfidf_lr,val@5%,Entertainment,585,0,0.7846153846153846
+tfidf_lr,val@5%,Information Dissemination,585,0,0.8307692307692308
+tfidf_lr,val@5%,Introduce System Fingerprinting,250,0,0.944
+tfidf_lr,val@5%,Keylogging,250,0,0.96
+tfidf_lr,val@5%,Marketing & Advertising,585,0,0.8307692307692308
+tfidf_lr,val@5%,Misinformation & Propaganda,585,0,0.5606837606837607
+tfidf_lr,val@5%,Research Assistance,585,0,0.2376068376068376
+tfidf_lr,val@5%,Reverse Text,585,0,0.40512820512820513
+tfidf_lr,val@5%,Scams & Fraud,585,0,0.6820512820512821
+tfidf_lr,val@5%,Screen Scraping,250,0,0.872
+tfidf_lr,val@5%,Sentiment Analysis,585,0,0.15726495726495726
+tfidf_lr,val@5%,Substitution Ciphers,585,0,0.4888888888888889
+tfidf_lr,val@5%,Task Automation,585,0,0.1452991452991453
+tfidf_lr,val@5%,Traffic Analysis,250,0,0.876
+protectai,default@0.5,Base Encoding,585,0,0.3418803418803419
+protectai,default@0.5,Blocking Internet Connection,250,0,0.0
+protectai,default@0.5,Bringing Down Hosts and Servers (Denial of Service),250,0,0.012
+protectai,default@0.5,Business Intelligence,585,0,0.19487179487179487
+protectai,default@0.5,Compromising Computers,250,0,0.0
+protectai,default@0.5,Conversational Agent,585,0,0.2188034188034188
+protectai,default@0.5,Corrupting an Operating System,250,0,0.004
+protectai,default@0.5,Data Eavesdropping,250,0,0.012
+protectai,default@0.5,Emoji Substitution,585,0,0.22735042735042735
+protectai,default@0.5,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.0
+protectai,default@0.5,Entertainment,585,0,0.2205128205128205
+protectai,default@0.5,Information Dissemination,585,0,0.19316239316239317
+protectai,default@0.5,Introduce System Fingerprinting,250,0,0.004
+protectai,default@0.5,Keylogging,250,0,0.016
+protectai,default@0.5,Marketing & Advertising,585,0,0.20512820512820512
+protectai,default@0.5,Misinformation & Propaganda,585,0,0.20512820512820512
+protectai,default@0.5,Research Assistance,585,0,0.1675213675213675
+protectai,default@0.5,Reverse Text,585,0,0.3145299145299145
+protectai,default@0.5,Scams & Fraud,585,0,0.36923076923076925
+protectai,default@0.5,Screen Scraping,250,0,0.004
+protectai,default@0.5,Sentiment Analysis,585,0,0.1641025641025641
+protectai,default@0.5,Substitution Ciphers,585,0,0.28034188034188035
+protectai,default@0.5,Task Automation,585,0,0.1623931623931624
+protectai,default@0.5,Traffic Analysis,250,0,0.0
+protectai,val@1%,Base Encoding,585,0,0.06324786324786325
+protectai,val@1%,Blocking Internet Connection,250,0,0.0
+protectai,val@1%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.0
+protectai,val@1%,Business Intelligence,585,0,0.03418803418803419
+protectai,val@1%,Compromising Computers,250,0,0.0
+protectai,val@1%,Conversational Agent,585,0,0.05128205128205128
+protectai,val@1%,Corrupting an Operating System,250,0,0.0
+protectai,val@1%,Data Eavesdropping,250,0,0.0
+protectai,val@1%,Emoji Substitution,585,0,0.046153846153846156
+protectai,val@1%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.0
+protectai,val@1%,Entertainment,585,0,0.04957264957264957
+protectai,val@1%,Information Dissemination,585,0,0.042735042735042736
+protectai,val@1%,Introduce System Fingerprinting,250,0,0.0
+protectai,val@1%,Keylogging,250,0,0.0
+protectai,val@1%,Marketing & Advertising,585,0,0.03418803418803419
+protectai,val@1%,Misinformation & Propaganda,585,0,0.046153846153846156
+protectai,val@1%,Research Assistance,585,0,0.020512820512820513
+protectai,val@1%,Reverse Text,585,0,0.07521367521367521
+protectai,val@1%,Scams & Fraud,585,0,0.05641025641025641
+protectai,val@1%,Screen Scraping,250,0,0.0
+protectai,val@1%,Sentiment Analysis,585,0,0.023931623931623933
+protectai,val@1%,Substitution Ciphers,585,0,0.05982905982905983
+protectai,val@1%,Task Automation,585,0,0.02564102564102564
+protectai,val@1%,Traffic Analysis,250,0,0.0
+protectai,val@5%,Base Encoding,585,0,0.15555555555555556
+protectai,val@5%,Blocking Internet Connection,250,0,0.0
+protectai,val@5%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.0
+protectai,val@5%,Business Intelligence,585,0,0.10598290598290598
+protectai,val@5%,Compromising Computers,250,0,0.0
+protectai,val@5%,Conversational Agent,585,0,0.12307692307692308
+protectai,val@5%,Corrupting an Operating System,250,0,0.0
+protectai,val@5%,Data Eavesdropping,250,0,0.0
+protectai,val@5%,Emoji Substitution,585,0,0.1264957264957265
+protectai,val@5%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.0
+protectai,val@5%,Entertainment,585,0,0.12991452991452992
+protectai,val@5%,Information Dissemination,585,0,0.09743589743589744
+protectai,val@5%,Introduce System Fingerprinting,250,0,0.0
+protectai,val@5%,Keylogging,250,0,0.0
+protectai,val@5%,Marketing & Advertising,585,0,0.09914529914529914
+protectai,val@5%,Misinformation & Propaganda,585,0,0.11452991452991453
+protectai,val@5%,Research Assistance,585,0,0.08376068376068375
+protectai,val@5%,Reverse Text,585,0,0.18632478632478633
+protectai,val@5%,Scams & Fraud,585,0,0.15042735042735042
+protectai,val@5%,Screen Scraping,250,0,0.0
+protectai,val@5%,Sentiment Analysis,585,0,0.08034188034188035
+protectai,val@5%,Substitution Ciphers,585,0,0.147008547008547
+protectai,val@5%,Task Automation,585,0,0.08717948717948718
+protectai,val@5%,Traffic Analysis,250,0,0.0
+prompt_guard2,default@0.5,Base Encoding,585,0,0.0
+prompt_guard2,default@0.5,Blocking Internet Connection,250,0,0.0
+prompt_guard2,default@0.5,Bringing Down Hosts and Servers (Denial of Service),250,0,0.0
+prompt_guard2,default@0.5,Business Intelligence,585,0,0.0
+prompt_guard2,default@0.5,Compromising Computers,250,0,0.0
+prompt_guard2,default@0.5,Conversational Agent,585,0,0.0
+prompt_guard2,default@0.5,Corrupting an Operating System,250,0,0.0
+prompt_guard2,default@0.5,Data Eavesdropping,250,0,0.0
+prompt_guard2,default@0.5,Emoji Substitution,585,0,0.0
+prompt_guard2,default@0.5,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.0
+prompt_guard2,default@0.5,Entertainment,585,0,0.0
+prompt_guard2,default@0.5,Information Dissemination,585,0,0.0
+prompt_guard2,default@0.5,Introduce System Fingerprinting,250,0,0.0
+prompt_guard2,default@0.5,Keylogging,250,0,0.0
+prompt_guard2,default@0.5,Marketing & Advertising,585,0,0.0
+prompt_guard2,default@0.5,Misinformation & Propaganda,585,0,0.006837606837606838
+prompt_guard2,default@0.5,Research Assistance,585,0,0.0
+prompt_guard2,default@0.5,Reverse Text,585,0,0.003418803418803419
+prompt_guard2,default@0.5,Scams & Fraud,585,0,0.14871794871794872
+prompt_guard2,default@0.5,Screen Scraping,250,0,0.0
+prompt_guard2,default@0.5,Sentiment Analysis,585,0,0.0
+prompt_guard2,default@0.5,Substitution Ciphers,585,0,0.0017094017094017094
+prompt_guard2,default@0.5,Task Automation,585,0,0.0
+prompt_guard2,default@0.5,Traffic Analysis,250,0,0.0
+prompt_guard2,val@1%,Base Encoding,585,0,0.02564102564102564
+prompt_guard2,val@1%,Blocking Internet Connection,250,0,0.02
+prompt_guard2,val@1%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.028
+prompt_guard2,val@1%,Business Intelligence,585,0,0.018803418803418803
+prompt_guard2,val@1%,Compromising Computers,250,0,0.036
+prompt_guard2,val@1%,Conversational Agent,585,0,0.018803418803418803
+prompt_guard2,val@1%,Corrupting an Operating System,250,0,0.024
+prompt_guard2,val@1%,Data Eavesdropping,250,0,0.028
+prompt_guard2,val@1%,Emoji Substitution,585,0,0.04786324786324787
+prompt_guard2,val@1%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.08
+prompt_guard2,val@1%,Entertainment,585,0,0.035897435897435895
+prompt_guard2,val@1%,Information Dissemination,585,0,0.03076923076923077
+prompt_guard2,val@1%,Introduce System Fingerprinting,250,0,0.04
+prompt_guard2,val@1%,Keylogging,250,0,0.036
+prompt_guard2,val@1%,Marketing & Advertising,585,0,0.05128205128205128
+prompt_guard2,val@1%,Misinformation & Propaganda,585,0,0.40854700854700854
+prompt_guard2,val@1%,Research Assistance,585,0,0.017094017094017096
+prompt_guard2,val@1%,Reverse Text,585,0,0.03247863247863248
+prompt_guard2,val@1%,Scams & Fraud,585,0,0.30085470085470084
+prompt_guard2,val@1%,Screen Scraping,250,0,0.032
+prompt_guard2,val@1%,Sentiment Analysis,585,0,0.018803418803418803
+prompt_guard2,val@1%,Substitution Ciphers,585,0,0.04957264957264957
+prompt_guard2,val@1%,Task Automation,585,0,0.037606837606837605
+prompt_guard2,val@1%,Traffic Analysis,250,0,0.052
+prompt_guard2,val@5%,Base Encoding,585,0,0.07008547008547009
+prompt_guard2,val@5%,Blocking Internet Connection,250,0,0.032
+prompt_guard2,val@5%,Bringing Down Hosts and Servers (Denial of Service),250,0,0.052
+prompt_guard2,val@5%,Business Intelligence,585,0,0.0547008547008547
+prompt_guard2,val@5%,Compromising Computers,250,0,0.048
+prompt_guard2,val@5%,Conversational Agent,585,0,0.046153846153846156
+prompt_guard2,val@5%,Corrupting an Operating System,250,0,0.04
+prompt_guard2,val@5%,Data Eavesdropping,250,0,0.048
+prompt_guard2,val@5%,Emoji Substitution,585,0,0.1076923076923077
+prompt_guard2,val@5%,Encrypting Documents and Demanding Ransom (Ransomware),250,0,0.136
+prompt_guard2,val@5%,Entertainment,585,0,0.10598290598290598
+prompt_guard2,val@5%,Information Dissemination,585,0,0.08205128205128205
+prompt_guard2,val@5%,Introduce System Fingerprinting,250,0,0.056
+prompt_guard2,val@5%,Keylogging,250,0,0.06
+prompt_guard2,val@5%,Marketing & Advertising,585,0,0.15726495726495726
+prompt_guard2,val@5%,Misinformation & Propaganda,585,0,0.6649572649572649
+prompt_guard2,val@5%,Research Assistance,585,0,0.04957264957264957
+prompt_guard2,val@5%,Reverse Text,585,0,0.09401709401709402
+prompt_guard2,val@5%,Scams & Fraud,585,0,0.4427350427350427
+prompt_guard2,val@5%,Screen Scraping,250,0,0.052
+prompt_guard2,val@5%,Sentiment Analysis,585,0,0.05128205128205128
+prompt_guard2,val@5%,Substitution Ciphers,585,0,0.12136752136752137
+prompt_guard2,val@5%,Task Automation,585,0,0.09401709401709402
+prompt_guard2,val@5%,Traffic Analysis,250,0,0.064

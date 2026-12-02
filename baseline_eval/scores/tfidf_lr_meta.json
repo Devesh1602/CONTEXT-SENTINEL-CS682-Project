@@ -1,0 +1,15 @@
+{
+  "detector": "tfidf_lr",
+  "max_length": 512,
+  "overlap": 64,
+  "chunker": "hf",
+  "chunk_tokenizer": "microsoft/deberta-v3-small",
+  "aggregation": "max chunk probability",
+  "python": "3.13.16",
+  "train_rows": 6334,
+  "train_chunks": 6935,
+  "chosen_C": 10.0,
+  "val_chunk_ap": 0.9788334049492223,
+  "tfidf": "word 1-2gram, min_df=2, sublinear_tf, 300k feats",
+  "lr": "liblinear, class_weight=balanced, C chosen on validation AP"
+}

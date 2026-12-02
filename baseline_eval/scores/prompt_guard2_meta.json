@@ -1,0 +1,12 @@
+{
+  "detector": "prompt_guard2",
+  "max_length": 512,
+  "overlap": 64,
+  "chunker": "hf",
+  "chunk_tokenizer": "microsoft/deberta-v3-small",
+  "aggregation": "max chunk probability",
+  "python": "3.13.16",
+  "hub_id": "meta-llama/Llama-Prompt-Guard-2-86M",
+  "note": "gated repo: accept the licence on HF + pass a token. LABEL_0=benign, LABEL_1=malicious",
+  "chunks_truncated_by_model_tokenizer": 1052
+}

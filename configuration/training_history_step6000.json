@@ -1,0 +1,63 @@
+{
+  "best_validation_nll_unweighted": 0.07899706771249919,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 3292,
+      "batches_completed": 5420278,
+      "epoch_complete": true,
+      "train_loss_weighted": 0.4535959793067089,
+      "validation_nll_unweighted": 0.16186255069296393,
+      "learning_rate": 1.3534533551553763e-05
+    },
+    {
+      "epoch": 2,
+      "global_step": 6584,
+      "batches_completed": 5420278,
+      "epoch_complete": true,
+      "train_loss_weighted": 0.004429850374370977,
+      "validation_nll_unweighted": 0.07899706771249919,
+      "learning_rate": 7.069067103109266e-06
+    }
+  ],
+  "seed": 42,
+  "model_name": "microsoft/deberta-v3-small",
+  "max_length": 512,
+  "overlap_tokens": 64,
+  "chunk_batch_size": 4,
+  "class_counts": [
+    1494.0,
+    11672.0
+  ],
+  "class_weights": [
+    4.406291961669922,
+    0.5639992952346802
+  ],
+  "training_examples": 13166,
+  "training_hard_negative_examples": 996,
+  "validation_examples": 3777,
+  "max_optimizer_steps": 9165,
+  "completed_optimizer_steps": 6584,
+  "chunk_aggregation": "maximum malicious probability per JSONL row",
+  "training_gradient": "memory-bounded hard max-instance approximation; winner selected in eval mode and recomputed with training dropout",
+  "early_stopping_metric": "unweighted validation row-level NLL",
+  "label_mapping": {
+    "BENIGN": 0,
+    "MALICIOUS": 1
+  },
+  "run_config": {
+    "train": "/content/neural_detector/data/processed/train_with_adversarial_augmentation.jsonl",
+    "validation": "/content/neural_detector/data/processed/validation.jsonl",
+    "model_name": "microsoft/deberta-v3-small",
+    "epochs": 3,
+    "batch_size": 4,
+    "max_length": 512,
+    "overlap_tokens": 64,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "max_steps": 9165,
+    "chunk_batch_size": 4
+  }
+}
