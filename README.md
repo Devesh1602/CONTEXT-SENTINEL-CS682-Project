@@ -2,11 +2,11 @@
 
 **Adversarially Robust Detection of Indirect Prompt Injection in RAG Systems**
 
-ContextSentinel is a neural detector that flags *indirect prompt injections*: malicious instructions hidden inside documents (emails, tables, code) that a Retrieval-Augmented Generation (RAG) system retrieves and passes to an LLM. We fine-tune `microsoft/deberta-v3-small` on the [Microsoft BIPIA](https://github.com/microsoft/BIPIA) benchmark with adversarial data augmentation. We then compare it with Meta Prompt Guard 2, ProtectAI's injection classifier, and a TF-IDF + Logistic Regression baseline on attack families **held out from training**.
+ContextSentinel is a neural detector that flags *indirect prompt injections*: malicious instructions hidden inside documents (emails, tables, code) that a Retrieval Augmented Generation (RAG) system retrieves and passes to an LLM. We fine-tune `microsoft/deberta-v3-small` on the [Microsoft BIPIA](https://github.com/microsoft/BIPIA) benchmark with adversarial data augmentation. We then compare it with Meta Prompt Guard 2, ProtectAI's injection classifier, and a TF-IDF + Logistic Regression baseline on attack families **held out from training**.
 
 > **Research question:** To what extent does adversarial data augmentation improve the generalization of neural prompt-injection detectors to unseen attack families at fixed false-positive rates?
 
-Course project for **COMPSCI 682 – Neural Networks: A Modern Introduction**, University of Massachusetts Amherst (Fall 2026).
+Course project for **COMPSCI 682 - Neural Networks: A Modern Introduction**, University of Massachusetts Amherst (Fall 2026).
 
 ---
 
@@ -85,15 +85,11 @@ The dataset is built from Microsoft's BIPIA benchmark (Email QA, Table QA and Co
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/ContextSentinel.git
+git clone https://github.com/Devesh1602/CONTEXT-SENTINEL-CS682-Project.git
 cd ContextSentinel
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
-
-### Model weights
-
-The trained weights (`model.safetensors`, about 570 MB) are **not stored in this repository** because they exceed GitHub's file size limit. `model/` holds only the tokenizer and config. To run inference, download the weights from <!-- TODO: add Hugging Face Hub / Google Drive link --> and put them in `model/`.
 
 ### Reproduce the baseline comparison
 
@@ -144,9 +140,11 @@ python -m scripts.calibrate_evaluate_resumable --checkpoint runs/deberta_adv/<ch
 ## Team
 
 <!-- TODO: add team member names and GitHub profiles -->
-- Devesh Singh – [@Devesh1602](https://github.com/Devesh1602)
+- Devesh Singh - [@Devesh1602](https://github.com/Devesh1602)
 - Mitali Sarnaik
-- …
+- Nia Sanjeev
+- Gomathi Kasiviswanathan
+- Nikhita Gharpure
 
 ## Acknowledgements
 
