@@ -1,0 +1,5 @@
+adversarial_model/model/
+*.safetensors
+*.bin
+*.pt
+*.pth

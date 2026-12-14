@@ -1,0 +1,15 @@
+{
+  "0.01": {
+    "threshold": 0.03679108992218971,
+    "val_fpr": 0.006230529595015576,
+    "val_recall": 1.0,
+    "target_fpr": 0.01
+  },
+  "0.05": {
+    "threshold": 0.03679108992218971,
+    "val_fpr": 0.006230529595015576,
+    "val_recall": 1.0,
+    "target_fpr": 0.05
+  },
+  "_source": "stored thresholds from evaluation.json of the ADVERSARIAL-trained DeBERTa run (selected on validation; the 1% and 5% targets select the same threshold because validation FPR is already 0.62% at recall 1.0)"
+}

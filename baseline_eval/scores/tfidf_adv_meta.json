@@ -1,0 +1,17 @@
+{
+  "detector": "tfidf_adv",
+  "detector_type": "tfidf_lr",
+  "train_file": "/content/drive/MyDrive/ContextSentinel_Mitali/adversarial_model/data/train_augmented_only.jsonl",
+  "max_length": 512,
+  "overlap": 64,
+  "chunker": "hf",
+  "chunk_tokenizer": "microsoft/deberta-v3-small",
+  "aggregation": "max chunk probability",
+  "python": "3.13.18",
+  "train_rows": 17990,
+  "train_chunks": 19765,
+  "chosen_C": 1.0,
+  "val_chunk_ap": 0.9884280150070605,
+  "tfidf": "word 1-2gram, min_df=2, sublinear_tf, 300k feats",
+  "lr": "liblinear, class_weight=balanced, C chosen on validation AP"
+}

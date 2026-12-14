@@ -1,0 +1,54 @@
+{
+  "best_validation_nll_unweighted": 0.012648178230636709,
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 4498,
+      "batches_completed": 10118251,
+      "epoch_complete": true,
+      "train_loss_weighted": 0.39000452291274823,
+      "validation_nll_unweighted": 0.012648178230636709,
+      "learning_rate": 5.499999999999744e-06
+    }
+  ],
+  "seed": 42,
+  "model_name": "microsoft/deberta-v3-small",
+  "max_length": 512,
+  "overlap_tokens": 64,
+  "chunk_batch_size": 4,
+  "class_counts": [
+    1388.0,
+    16602.0
+  ],
+  "class_weights": [
+    6.4805474281311035,
+    0.541802167892456
+  ],
+  "training_examples": 17990,
+  "training_hard_negative_examples": 0,
+  "validation_examples": 3777,
+  "max_optimizer_steps": 8996,
+  "completed_optimizer_steps": 4498,
+  "chunk_aggregation": "maximum malicious probability per JSONL row",
+  "training_gradient": "memory-bounded hard max-instance approximation; winner selected in eval mode and recomputed with training dropout",
+  "early_stopping_metric": "unweighted validation row-level NLL",
+  "label_mapping": {
+    "BENIGN": 0,
+    "MALICIOUS": 1
+  },
+  "run_config": {
+    "train": "/content/drive/MyDrive/contextsentinel-aug/train_augmented_only.jsonl",
+    "validation": "/content/ContextSentinel/data/validation.jsonl",
+    "model_name": "microsoft/deberta-v3-small",
+    "epochs": 2,
+    "batch_size": 4,
+    "max_length": 512,
+    "overlap_tokens": 64,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "seed": 42,
+    "max_steps": 0,
+    "chunk_batch_size": 4
+  }
+}
