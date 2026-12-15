@@ -108,7 +108,7 @@ The notebook was written for Google Colab and expects the project folder at `/co
 
 ## Team
 
-- Nia Sanjeev – RAG pipeline and end-to-end security evaluation
+- Nia Sanjeev – RAG pipeline and end-to-end security evaluation ([@NiaSanjeev] (https://github.com/NiaSanjeev))
 - Devesh Singh – DeBERTa training ([@Devesh1602](https://github.com/Devesh1602))
 - Mitali Sarnaik – baselines and unified evaluation
 - Gomathi Kasiviswanathan – dataset
